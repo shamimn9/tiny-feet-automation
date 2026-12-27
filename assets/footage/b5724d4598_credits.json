@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "file": "assets\\footage\\b5724d4598ae7e62fceabb15467a640d1a576e3a69a858dcb293eb2a3e28dcdf_scene01.mp4",
+    "provider": "Pixabay",
+    "video_id": "202964",
+    "source_page": "https://pixabay.com/videos/id-202964/",
+    "user": "Natsu_444",
+    "tags": "Ramadan, Islamic, Islam, crescent moon, lantern, star, gold, purple, ornament, pattern, decorative, background, greeting, celebration, holy month, Muslim, hanging, glowing, particle, beautiful wallpaper, animation, vertical, arabesque",
+    "width": 2160,
+    "height": 3840,
+    "duration_seconds": 10.0,
+    "search_query": "friend pendant month",
+    "downloaded_at_unix": 1798386050
+  },
+  {
+    "scene": 2,
+    "file": "assets\\footage\\b5724d4598ae7e62fceabb15467a640d1a576e3a69a858dcb293eb2a3e28dcdf_scene02.mp4",
+    "provider": "Pixabay",
+    "video_id": "346444",
+    "source_page": "https://pixabay.com/videos/id-346444/",
+    "user": "doktorkleinmusic",
+    "tags": "cyborg, android, design, calibration, analysis, robot, ai, artificial, intelligence, neural, network, brain, digital, technology, neurons, connections, synapse, data, processing, cyber",
+    "width": 2160,
+    "height": 3840,
+    "duration_seconds": 10.0,
+    "search_query": "neural network technology",
+    "downloaded_at_unix": 1798386057
+  },
+  {
+    "scene": 3,
+    "file": "assets\\footage\\b5724d4598ae7e62fceabb15467a640d1a576e3a69a858dcb293eb2a3e28dcdf_scene03.mp4",
+    "provider": "Pixabay",
+    "video_id": "391372",
+    "source_page": "https://pixabay.com/videos/id-391372/",
+    "user": "lazarosv",
+    "tags": "futuristic, datacenter, servers, blue light, photorealistic, stack, technology, computers, artificial intelligence, cybersecurity, digital, innovation, tech, data storage, network, high tech, data center, machine learning, server, virtual",
+    "width": 1440,
+    "height": 2582,
+    "duration_seconds": 5.0,
+    "search_query": "data center server",
+    "downloaded_at_unix": 1798386064
+  },
+  {
+    "scene": 4,
+    "file": "assets\\footage\\b5724d4598ae7e62fceabb15467a640d1a576e3a69a858dcb293eb2a3e28dcdf_scene04.mp4",
+    "provider": "Pixabay",
+    "video_id": "348042",
+    "source_page": "https://pixabay.com/videos/id-348042/",
+    "user": "doktorkleinmusic",
+    "tags": "coding, programmer, developer, screen, glasses, reflection, code, technology, focus, work, computer, concentration, software, programming, digital, internet, cyber, business, data, monitor",
+    "width": 2160,
+    "height": 3840,
+    "duration_seconds": 10.0,
+    "search_query": "software developer coding",
+    "downloaded_at_unix": 1798386071
+  },
+  {
+    "scene": 5,
+    "file": "assets\\footage\\b5724d4598ae7e62fceabb15467a640d1a576e3a69a858dcb293eb2a3e28dcdf_scene05.mp4",
+    "provider": "Pixabay",
+    "video_id": "174167",
+    "source_page": "https://pixabay.com/videos/id-174167/",
+    "user": "Eartvideos",
+    "tags": "female android, cyborg, humanoid robot, artificial intelligence, science fiction, futuristic, robotic face, portrait, close-up, circuitry, mechanical, metal, glowing eyes, cybernetic, technology, digital art, copper, blue, symmetry, head",
+    "width": 2160,
+    "height": 3840,
+    "duration_seconds": 24.0,
+    "search_query": "futuristic robot technology",
+    "downloaded_at_unix": 1798386082
+  }
+]

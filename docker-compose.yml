@@ -1,0 +1,9 @@
+services:
+  viralurdu:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./output:/app/output
+      - ./data:/app/data
+    command: ["python", "-m", "viralurdu.cli", "schedule"]

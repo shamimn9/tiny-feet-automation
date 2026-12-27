@@ -1,0 +1,41 @@
+{
+  "title": "The AI Shift: What Changes Next?",
+  "category": "technology-business-science",
+  "scenes": [
+    {
+      "title": "The shift is already happening",
+      "spoken": "Artificial intelligence is moving out of the research lab and into everyday work. It is changing how companies build products, analyse information, and serve customers.",
+      "caption": "AI is moving into everyday work.",
+      "asset": "../assets/footage/scene01.mp4",
+      "search_terms": "futuristic city technology artificial intelligence"
+    },
+    {
+      "title": "Not just chatbots",
+      "spoken": "The biggest changes are not limited to chatbots. AI is being used in medical imaging, industrial inspection, scientific research, logistics, and software development.",
+      "caption": "Healthcare. Industry. Science. Logistics.",
+      "asset": "../assets/footage/scene02.mp4",
+      "search_terms": "robot automation industrial factory"
+    },
+    {
+      "title": "Tasks change before jobs disappear",
+      "spoken": "In many occupations, AI can automate individual tasks without replacing the entire role. Human judgement, accountability, creativity, and communication still matter.",
+      "caption": "Tasks may change before entire jobs do.",
+      "asset": "../assets/footage/scene03.mp4",
+      "search_terms": "office professionals working computers modern workplace"
+    },
+    {
+      "title": "The advantage is adaptation",
+      "spoken": "The practical advantage will come from learning how to work with these tools: checking their output, asking better questions, and applying real domain knowledge.",
+      "caption": "Learn the tools. Verify the results. Add expertise.",
+      "asset": "../assets/footage/scene04.mp4",
+      "search_terms": "scientific research laboratory medical technology"
+    },
+    {
+      "title": "What will you learn next?",
+      "spoken": "AI will not affect every industry in the same way. The better question is not whether AI will change your field, but which skills will help you adapt. What are you learning next?",
+      "caption": "What skill are you learning next?",
+      "asset": "../assets/footage/scene05.mp4",
+      "search_terms": "human collaborating with robot future workplace"
+    }
+  ]
+}

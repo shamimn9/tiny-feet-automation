@@ -1,0 +1,61 @@
+{
+  "id": "ai-job-impact-2026",
+  "topic": "AI tumhari naukri khatam kar degi? Haqeeqat kya hai?",
+  "language": "ur-Latn",
+  "voice_style": "user-cloned-Pakistani-male",
+  "title": "AI Aapki Naukri Khatam Kar Degi? | Haqeeqat",
+  "description": "AI aur jobs par 60-second Roman Urdu explainer. ILO ke research findings ki bunyaad par.",
+  "hashtags": [
+    "#AI",
+    " #ArtificialIntelligence",
+    "#FutureOfWork",
+    "#RomanUrdu",
+    "#ViralUrdu"
+  ],
+  "narration": [
+    "Kya artificial intelligence aapki naukri khatam kar degi? Seedha jawab hai: kuch kaam zaroor badlenge, lekin har job khatam nahi hogi.",
+    "International Labour Organization ki 2025 research ke mutabiq, duniya bhar mein har chaar mein se ek worker aisi occupation mein hai jahan generative AI ka kuch na kuch asar ho sakta hai.",
+    "Lekin yahan ek important baat samjhein. AI exposure ka matlab yeh nahi ke naukri lazmi khatam ho jayegi. Iska matlab hai ke us job ke kuch tasks AI se badal sakte hain.",
+    "Misal ke taur par, reports ka pehla draft, data sorting, ya routine emails AI kar sakti hai. Lekin context samajhna, faisla lena, zimmedari aur logon ke saath kaam karna ab bhi bohat aham hai.",
+    "Is liye panic karne ke bajaye apni field mein AI tools use karna seekhein. Communication, problem solving aur domain knowledge ke saath AI skills aapko zyada adaptable bana sakti hain.",
+    "Ab aap batayein: aapke khayal mein AI aapki field ko kaise badlegi? Apni job ya profession comment mein likhein. Aur aisi simple explainers ke liye ViralUrdu ko follow karein."
+  ],
+  "scenes": [
+    {
+      "text": "AI Aap Ki Job Legi?",
+      "visual": "AI robot, brain network, workplace automation",
+      "subtitle": "AI aapki job le legi? Jawab itna simple nahi.",
+      "spoken": "Kya artificial intelligence aapki naukri khatam kar degi? Seedha jawab hai: kuch kaam zaroor badlenge, lekin har job khatam nahi hogi."
+    },
+    {
+      "text": "1 In 4 Workers",
+      "visual": "global workers, statistics chart",
+      "subtitle": "ILO ke mutabiq, duniya mein har 4 mein se 1 worker ki job GenAI se kuch had tak exposed hai.",
+      "spoken": "International Labour Organization ki 2025 research ke mutabiq, duniya bhar mein har chaar mein se ek worker aisi occupation mein hai jahan generative AI ka kuch na kuch asar ho sakta hai."
+    },
+    {
+      "text": "Exposure ≠ Job Loss",
+      "visual": "magnifier fact check research",
+      "subtitle": "AI exposure ka matlab yeh nahi ke job zaroor khatam ho jayegi.",
+      "spoken": "Lekin yahan ek important baat samjhein. AI exposure ka matlab yeh nahi ke naukri lazmi khatam ho jayegi. Iska matlab hai ke us job ke kuch tasks AI se badal sakte hain."
+    },
+    {
+      "text": "Tasks Will Change",
+      "visual": "workflow input process output, office tasks",
+      "subtitle": "Routine tasks automate ho sakte hain; insani judgement aur responsibility ab bhi matter karti hai.",
+      "spoken": "Misal ke taur par, reports ka pehla draft, data sorting, ya routine emails AI kar sakti hai. Lekin context samajhna, faisla lena, zimmedari aur logon ke saath kaam karna ab bhi bohat aham hai."
+    },
+    {
+      "text": "Adapt, Don't Panic",
+      "visual": "person learning skills, growth chart",
+      "subtitle": "AI ko use karna seekhein — apni field ke saath AI skills bhi develop karein.",
+      "spoken": "Is liye panic karne ke bajaye apni field mein AI tools use karna seekhein. Communication, problem solving aur domain knowledge ke saath AI skills aapko zyada adaptable bana sakti hain."
+    },
+    {
+      "text": "Aap Ka Next Step?",
+      "visual": "phone comments community",
+      "subtitle": "Aapki job mein AI ka sab se bara impact kya hoga? Comment karein.",
+      "spoken": "Ab aap batayein: aapke khayal mein AI aapki field ko kaise badlegi? Apni job ya profession comment mein likhein. Aur aisi simple explainers ke liye ViralUrdu ko follow karein."
+    }
+  ]
+}

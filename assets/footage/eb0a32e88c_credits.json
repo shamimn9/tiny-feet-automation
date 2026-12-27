@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "file": "assets\\footage\\eb0a32e88c9afcd7aa0a11b015acc4e729f0fabfcf62ef43e28e20078d5ee525_scene01.mp4",
+    "provider": "Pixabay",
+    "video_id": "1006",
+    "source_page": "https://pixabay.com/videos/id-1006/",
+    "user": "Coverr-Free-Footage",
+    "tags": "clothing, fashion, shop, store, dress, retail, wear, shirt, shopping, colorful, apparel, sale, wardrobe, color, garment, boutique, hanger, fabric, clothing store, fashionable",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": 19.0,
+    "search_query": "sale meta smart",
+    "downloaded_at_unix": 1798385948
+  },
+  {
+    "scene": 2,
+    "file": "assets\\footage\\eb0a32e88c9afcd7aa0a11b015acc4e729f0fabfcf62ef43e28e20078d5ee525_scene02.mp4",
+    "provider": "Pixabay",
+    "video_id": "60574",
+    "source_page": "https://pixabay.com/videos/id-60574/",
+    "user": "Danil_Shostak",
+    "tags": "computer, motherboard, processor, CPU, RAM, memory module, circuit board, electronics, computer hardware, microchip, semiconductor, processor socket, capacitor, component, desktop computer, technology, close-up, macro, green, black",
+    "width": 3840,
+    "height": 2160,
+    "duration_seconds": 7.0,
+    "search_query": "computer microchip closeup",
+    "downloaded_at_unix": 1798385956
+  },
+  {
+    "scene": 3,
+    "file": "assets\\footage\\eb0a32e88c9afcd7aa0a11b015acc4e729f0fabfcf62ef43e28e20078d5ee525_scene03.mp4",
+    "provider": "Pixabay",
+    "video_id": "5074",
+    "source_page": "https://pixabay.com/videos/id-5074/",
+    "user": "tommyvideo",
+    "tags": "motherboard, computer-hardware, expansion-slot, circuit-board, computer, technology, electronics, blue, abstract, background, beautiful wallpaper, digital, futuristic, light-beam, glowing, close-up, macro, data, chipset, computer-component, motion-blur",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": 8.0,
+    "search_query": "engineer laboratory tech",
+    "downloaded_at_unix": 1798385959
+  },
+  {
+    "scene": 4,
+    "file": "assets\\footage\\eb0a32e88c9afcd7aa0a11b015acc4e729f0fabfcf62ef43e28e20078d5ee525_scene04.mp4",
+    "provider": "Pixabay",
+    "video_id": "241218",
+    "source_page": "https://pixabay.com/videos/id-241218/",
+    "user": "u_e6gsmuqsb9",
+    "tags": "laptop, programming, coding, programmer, developer, typing, keyboard, computer, software, source-code, technology, screen, workspace, remote-work, freelance, digital, internet, hands, indoors, work",
+    "width": 1080,
+    "height": 1920,
+    "duration_seconds": 11.0,
+    "search_query": "developer laptop screen",
+    "downloaded_at_unix": 1798385961
+  },
+  {
+    "scene": 5,
+    "file": "assets\\footage\\eb0a32e88c9afcd7aa0a11b015acc4e729f0fabfcf62ef43e28e20078d5ee525_scene05.mp4",
+    "provider": "Pixabay",
+    "video_id": "324085",
+    "source_page": "https://pixabay.com/videos/id-324085/",
+    "user": "doktorkleinmusic",
+    "tags": "futuristic, train, transport, city, night, moon, fullmoon, scifi, technology, future, cyberpunk, urban, metro, railway, skyline, lights, neon, modern, architecture",
+    "width": 2160,
+    "height": 3808,
+    "duration_seconds": 19.0,
+    "search_query": "future city skyline night",
+    "downloaded_at_unix": 1798385975
+  }
+]

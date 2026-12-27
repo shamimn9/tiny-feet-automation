@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/*
+!output/.gitkeep
+data/*
+!data/.gitkeep
+logs/*
+backups/
+token.json
+client_secret.json
+*.lock

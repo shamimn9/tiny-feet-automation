@@ -1,0 +1,3 @@
+# Optional experimental voice-cloning dependencies; install only in a separate env first.
+omnivoice
+soundfile

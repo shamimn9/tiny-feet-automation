@@ -1,0 +1,1 @@
+Place the existing, working Windows Task Scheduler scripts here: `install_schedule.ps1`, `remove_schedule.ps1`, and `run_scheduled.ps1`. Copy them from your local production project; do not replace them with guessed versions.

@@ -1,0 +1,72 @@
+[
+  {
+    "scene": 1,
+    "file": "assets\\footage\\3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene01.mp4",
+    "provider": "Pixabay",
+    "video_id": "8947",
+    "source_page": "https://pixabay.com/videos/id-8947/",
+    "user": "RPXStudio",
+    "tags": "Earth, rotation, planet, space, 3D, universe, solar-system, blue, cosmos, orbit, NASA, galaxy, Earth-view, global, Earth-from-space, planetary, atmosphere, celestial, astronomy, space-exploration",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": 15.0,
+    "search_query": "nasa shares image",
+    "downloaded_at_unix": 1798386158
+  },
+  {
+    "scene": 2,
+    "file": "assets\\footage\\3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene02.mp4",
+    "provider": "Pixabay",
+    "video_id": "262188",
+    "source_page": "https://pixabay.com/videos/id-262188/",
+    "user": "Kost9n4",
+    "tags": "microscope, laboratory, scientist, biology, research, experiment, petri-dish, glass-dish, specimen, sample, blue-glove, glove, examination, analysis, microbiology, medical-research, close-up, precision, laboratory-equipment, science, glass-slide",
+    "width": 4096,
+    "height": 2160,
+    "duration_seconds": 14.0,
+    "search_query": "scientist microscope lab",
+    "downloaded_at_unix": 1798386163
+  },
+  {
+    "scene": 3,
+    "file": "assets\\footage\\3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene03.mp4",
+    "provider": "Pixabay",
+    "video_id": "6973",
+    "source_page": "https://pixabay.com/videos/id-6973/",
+    "user": "JohannesW",
+    "tags": "dna, helix, desoxyribonucleic-acid, science, biology, genetics, research, spiral, double-helix, 3d, microscopic, close-up, technology, medical, biotechnology, molecular, structure, cell, abstract, laboratory",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": 7.0,
+    "search_query": "dna biology research",
+    "downloaded_at_unix": 1798386164
+  },
+  {
+    "scene": 4,
+    "file": "assets\\footage\\3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene04.mp4",
+    "provider": "Pixabay",
+    "video_id": "76395",
+    "source_page": "https://pixabay.com/videos/id-76395/",
+    "user": "lumosajans",
+    "tags": "laboratory, pipette, microplate, liquid-handling, automation, sample, chemistry, research, science, medical-laboratory, analysis, biotechnology, experiment, laboratory-equipment, precision, robotic, instrument, diagnostic-test, liquid, blue",
+    "width": 3840,
+    "height": 2160,
+    "duration_seconds": 13.0,
+    "search_query": "chemistry glass tubes",
+    "downloaded_at_unix": 1798386171
+  },
+  {
+    "scene": 5,
+    "file": "assets\\footage\\3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene05.mp4",
+    "provider": "Pixabay",
+    "video_id": "1175",
+    "source_page": "https://pixabay.com/videos/id-1175/",
+    "user": "TBIT",
+    "tags": "Earth, planet, globe, space, universe, cosmos, astronomy, science, night, city-light, atmosphere, cloud, star, light-flare, rotation, animation, digital-rendering, blue, Earth at night, celestial-body",
+    "width": 1920,
+    "height": 1080,
+    "duration_seconds": 20.0,
+    "search_query": "space earth science",
+    "downloaded_at_unix": 1798386174
+  }
+]

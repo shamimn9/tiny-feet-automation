@@ -1,0 +1,88 @@
+{
+  "id": "3cdba187a9",
+  "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve #Shorts",
+  "headline": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+  "category": "Science",
+  "language": "en",
+  "channel_name": "Tiny Feet$",
+  "channel_handle": "@tinyfeets786",
+  "created_at": "2026-12-27T16:42:36.455931+01:00",
+  "source_url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_campaign=rss&at_medium=RSS",
+  "source_urls": [
+    "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_campaign=rss&at_medium=RSS",
+    "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays"
+  ],
+  "source_name": "BBC Science",
+  "published": "2026-12-24T14:22:48+00:00",
+  "source_summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+  "corroborating_sources": [
+    {
+      "source": "NASA News",
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays",
+      "published": "2026-12-24T05:05:00+00:00"
+    }
+  ],
+  "description": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve\n\nThe stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.\n\nSource (BBC Science): https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_campaign=rss&at_medium=RSS\nRelated (NASA News): https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays\n\nDaily science briefings by Tiny Feet$ (@tinyfeets786).\nVerify key facts against the original sources above.\n\n#Science #Research #Discovery #TechAndScience #Shorts",
+  "hashtags": [
+    "#Science",
+    "#Research",
+    "#Discovery",
+    "#TechAndScience",
+    "#Shorts"
+  ],
+  "tags": [
+    "Tiny Feet$",
+    "Science",
+    "YouTube Shorts",
+    "Tech News",
+    "Science News",
+    "Innovation",
+    "Daily Explainer",
+    "Nasa",
+    "shares",
+    "image",
+    "Christmas",
+    "Tree"
+  ],
+  "duration_target_seconds": "45-60",
+  "word_count": 133,
+  "scenes": [
+    {
+      "title": "Breaking Update",
+      "spoken": "Stop scrolling. A major shift in science just made headlines: Nasa shares image of 'Christmas Tree' star cluster on holiday eve.",
+      "visual_description": "Cinematic opening shot reflecting Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "asset": "../../assets/footage/3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene01.mp4",
+      "search_terms": "nasa shares image"
+    },
+    {
+      "title": "Key Details",
+      "spoken": "Here is what we know from BBC Science. The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "visual_description": "Realistic b-roll supporting science news details",
+      "asset": "../../assets/footage/3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene02.mp4",
+      "search_terms": "scientist microscope lab"
+    },
+    {
+      "title": "Why It Matters",
+      "spoken": "Why does this matter right now? Because moves like this signal where science is heading next, shaping how teams build, compete, and adapt over the coming months. Similar coverage is also being reported by NASA News.",
+      "visual_description": "Dynamic visual showing real-world science impact",
+      "asset": "../../assets/footage/3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene03.mp4",
+      "search_terms": "dna biology research"
+    },
+    {
+      "title": "Keep Context",
+      "spoken": "Still, stay skeptical of quick headlines. Real impact depends on execution, independent testing, and verified follow-through, so we always link the original reporting below.",
+      "visual_description": "Focused modern editorial visual reinforcing careful analysis",
+      "asset": "../../assets/footage/3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene04.mp4",
+      "search_terms": "chemistry glass tubes"
+    },
+    {
+      "title": "Your Take?",
+      "spoken": "What do you think happens next? Drop your take in the comments, and subscribe to Tiny Feet$ for sharp daily updates in under sixty seconds.",
+      "visual_description": "Engaging closing visual inviting viewer discussion",
+      "asset": "../../assets/footage/3cdba187a91aba4d198dab3e097197bf2e611e9a1bae2c5dab95f4194e41a577_scene05.mp4",
+      "search_terms": "space earth science"
+    }
+  ],
+  "job_id": "tf_20261227_8eec0fa1"
+}

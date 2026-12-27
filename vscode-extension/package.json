@@ -1,0 +1,24 @@
+{
+  "name": "viralurdu-ai-control-panel",
+  "displayName": "ViralUrdu AI Control Panel",
+  "description": "Local control panel for ViralUrdu AI video generation and Windows scheduling.",
+  "version": "0.2.0",
+  "publisher": "viralurdu-local",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other"],
+  "activationEvents": ["onCommand:viralurdu.openPanel"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "viralurdu.openPanel", "title": "ViralUrdu AI: Open Control Panel" }
+    ],
+    "configuration": {
+      "title": "ViralUrdu AI",
+      "properties": {
+        "viralurdu.condaEnvironment": { "type": "string", "default": "viralurdu", "description": "Conda environment containing the main ViralUrdu dependencies." },
+        "viralurdu.cloneEnvironment": { "type": "string", "default": "viralurdu-clone", "description": "Conda environment containing the experimental OmniVoice dependencies." },
+        "viralurdu.condaExecutable": { "type": "string", "default": "conda", "description": "Conda executable available on PATH, or its full path." }
+      }
+    }
+  }
+}
